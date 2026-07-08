@@ -1,0 +1,25 @@
+body{
+    font-family:sans-serif;
+    text-align:center;
+    padding:30px;
+}
+
+img{
+    border-radius:20px;
+}
+
+#app{
+
+    max-width:600px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 10px gray;
+
+}
